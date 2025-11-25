@@ -40,11 +40,6 @@
 {"source": "aho’iha", "pos": "sustantivo", "description": "Tapa, cobertor.", "target": ["tapa", "cobertor"]}
 {"source": "ahoja", "pos": "sustantivo", "description": "Frazada, poncho, manta, manto, tapado, velo, tapa, rebozo, cobija, colcha, abrigo.", "target": ["frazada", "poncho", "manta", "manto", "tapado", "velo", "tapa", "rebozo", "cobija", "colcha", "abrigo"]}
 {"source": "ahy’o", "pos": "sustantivo", "description": "Garganta, laringe, faringe, voz.", "target": ["garganta", "laringes", "faringe", "voz"]}
-{"source": "kororõ", "pos": "sustantivo", "description": "Afonía, ronquera, asma.", "target": ["afonía", "ronquera", "asma"], "related_to": "ahy’o"}
-{"source": "parará", "pos": "sustantivo", "description": "Catarro.", "target": "catarro", "related_to": "ahy’o"}
-{"source": "rasy", "pos": "sustantivo", "description": "Laringitis, romadizo, angina.", "target": ["laringitis", "romadizo", "angina"], "related_to": "ahy’o"}
-{"source": "ra'y (ahy’o)", "pos": "sustantivo", "description": "Amígdalas.", "target": "amígdalas", "related_to": "ahy’o"}
-{"source": "ruru", "pos": "sustantivo", "description": "Laringitis.", "target": "laringitis", "related_to": "ahy’o"}
 {"source": "ahy’o api", "pos": "verbo atributivo", "description": "Atorarse.", "target": "atorarse"}
 {"source": "ahy’ojere", "pos": "verbo atributivo", "description": "Tener náuseas.", "target": "tener náuseas"}
 {"source": "ahy’opa’ã", "pos": "verbo atributivo", "description": "Atorarse, atragantarse (con sólidos).", "target": ["atorarse", "atragantarse"]}
