@@ -1,8 +1,5 @@
-{"source": "a", "pos": "vocal", "description": "Vocal que se pronuncia igual que en español.", "senses": ["Prefijo a.", "1ª persona singular para verbos propios."], "target": "a"}
-{"source": "ã", "pos": "vocal", "description": "Vocal que se pronuncia igual que la 'a' pero con timbre nasal.", "senses": ["Demostrativo: estos, estas.", "Sombra, ausencia, faringe o extremo de la laringe.", "Alma, espíritu."], "target": null}
-{"source": "'a", "pos": "sustantivo / verbo", "description": "Múltiples acepciones.", "senses": ["Fruto, fruta.", "Caída.", "Huevo.", "Caer.", "Fructificar, tener frutas.", "Impresionar, caer bien o mal.", "Sucumbir, perder el puesto.", "Nacer."], "target": null}
-{"source": "'a jey", "pos": "verbo", "description": "Recaer, recobrar.", "target": "recaer"}
-{"source": "'a amandáu", "pos": "verbo", "description": "Granizar.", "target": "granizar"}
+{"source": "a", "pos": "vocal", "description": "Vocal que se pronuncia igual que en español.", "senses": [ "1ª persona singular para verbos propios."], "target": "a"}
+{"source": "ã", "pos": "vocal", "description": "Vocal que se pronuncia igual que la 'a' pero con timbre nasal.", "senses": ["estos, estas.", "Sombra, ausencia, faringe o extremo de la laringe.", "Alma, espíritu."], "target": null}
 {"source": "’ã", "pos": "sustantivo", "senses": ["Ausencia.", "Abrigo.", "Sombra."], "target": ["ausencia", "abrigo", "sombra"]}
 {"source": "ache", "pos": "sustantivo", "description": "Parcialidad indígena guaraní guayakí.", "target": "étnias aché"}
 {"source": "achegety", "pos": "sustantivo", "description": "Neologismo.", "target": "alfabeto", "example": "achegety = abecedario"}
@@ -34,8 +31,8 @@
 {"source": "aha", "pos": "verbo irregular", "description": "Voy.", "target": "voy"}
 {"source": "ahániri", "pos": "adverbio negativo", "description": "No. Tampoco.", "target": ["no", "tampoco"]}
 {"source": "ahẽ", "pos": "adjetivo / sustantivo", "description": "1. Malo, perverso. 2. Diablo, satanás, satán, demonio. ahẽ ra'y: Endemoniado, hijo de diablo.", "target": ["malo", "perverso", "diablo", "demonio"]}
-{"source": "año", "pos": "sustantivo / verbo atributivo", "description": "Suspiro, deseo, añoranza. Suspira, desear, añorar, penar.", "target": ["suspiro", "deseo", "añoranza"]}
-{"source": "ahógo", "pos": "h., sustantivo", "description": "Asma.", "target": "asma"}
+{"source": "ãho", "pos": "sustantivo / verbo atributivo", "description": "Suspiro, deseo, añoranza. Suspira, desear, añorar, penar.", "target": ["suspiro", "deseo", "añoranza"]}
+{"source": "ahógo", "pos": "sustantivo", "description": "Asma.", "target": "asma"}
 {"source": "aho'i", "pos": "verbo", "description": "Ver 'jaho'i'.", "target": null}
 {"source": "aho’iha", "pos": "sustantivo", "description": "Tapa, cobertor.", "target": ["tapa", "cobertor"]}
 {"source": "ahoja", "pos": "sustantivo", "description": "Frazada, poncho, manta, manto, tapado, velo, tapa, rebozo, cobija, colcha, abrigo.", "target": ["frazada", "poncho", "manta", "manto", "tapado", "velo", "tapa", "rebozo", "cobija", "colcha", "abrigo"]}
@@ -46,9 +43,12 @@
 {"source": "ahy’opyáu", "pos": "sustantivo / verbo", "description": "1. Ronquera, afonía, disfonía. 2. Enronquecerse.", "target": ["ronquera", "afonía", "disfonía"]}
 {"source": "ahy’otĩ", "pos": "sustantivo", "description": "Campanilla, úvula, velo del paladar.", "target": ["campanilla", "úvula", "velo del paladar"]}
 {"source": "ai", "pos": "sustantivo", "description": "Llaga, úlcera, herida, quiste.", "target": ["llaga", "úlcera", "herida", "quiste"]}
-{"source": "ai karu", "pos": "sustantivo", "description": "Pústula.", "target": "pústula"}
 {"source": "ai pochỹ", "pos": "sustantivo", "description": "Lepra.", "target": "lepra"}
-{"source": "aícha", "pos": "adverbio", "description": "Tan, tanto, así.", "target": ["tan", "tanto", "así"]}
+{"source": "ãicha", "pos": "adverbio", "description": "Tan, tanto, así.", "target": ["tan", "tanto", "así"]}
 {"source": "aichejáranga", "pos": "interjección", "description": "¡Pobre!, ¡Pobrecito!, ¡Lástima!", "target": ["¡pobre!", "¡pobrecito!", "¡lástima!"]}
 {"source": "aiguyĩ", "pos": "sustantivo", "description": "Quiste.", "target": "quiste"}
-{"source": "aihuépe", "pos": "interjección", "description": "¡Qué barbaridad!, ¡Qué maravilla!", "target": ["¡qué barbaridad!", "¡qué maravilla!"]}
+{"source": "aihuepéte", "pos": "interjección", "description": "¡Qué barbaridad!, ¡Qué maravilla!", "target": ["¡qué barbaridad!", "¡qué maravilla!"]}
+{"source": "aína", "pos": "interjección", "description": "Indica aspecto imperfectivo usado con verbos en primera persona singular. Durante un cierto tiempo", "target": ["ay"]}
+{"source": "aihuepéte", "pos": "interjección", "description": "¡Qué barbaridad!, ¡Qué maravilla!", "target": ["¡qué barbaridad!", "¡qué maravilla!"]}
+{"source": "aipo", "pos": "adjetivo / demostrativo", "description": "Ese, aquel ", "target": ["ese", "aquel"]}
+{"source": "aipota", "pos": "verbo", "description": "Desear, querer.", "target": "desear"}
